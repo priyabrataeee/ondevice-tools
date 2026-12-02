@@ -44,7 +44,7 @@
   .channel-key { position: absolute; left: var(--key-x); top: var(--key-y); transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: 92px; height: 70px; padding: 0 4px; background: var(--qt-surface-strong); border: 1px solid var(--qt-border-strong); border-radius: 5px; color: var(--qt-muted); box-shadow: 0 4px 0 var(--qt-border); cursor: pointer; transition: transform .16s, background .16s, box-shadow .16s; }
   .channel-key:hover { color: var(--qt-brand); border-color: var(--qt-brand); transform: translate(-50%, calc(-50% - 2px)); }
   .channel-key[aria-pressed='true'] { background: var(--qt-brand); color: var(--qt-brand-fg); border-color: var(--qt-brand); box-shadow: 0 1px 0 var(--qt-border-strong); transform: translate(-50%, calc(-50% + 3px)); }
-  .key-number { position: absolute; top: 4px; left: 5px; font: 11px/1.2 var(--font-mono); opacity: .8; }
+  .key-number { position: absolute; top: 4px; left: 5px; font: 11px/1.2 var(--font-mono); }
   .channel-icon { width: 19px; height: 19px; flex-shrink: 0; }
   .key-name { text-align: center; font: 600 11px/1.15 var(--font-mono); letter-spacing: .02em; }
   .key-indicator { position: absolute; width: 3px; height: 3px; right: 6px; top: 6px; background: var(--qt-border-strong); border-radius: 50%; }

@@ -268,7 +268,7 @@ export class PrivacyComponent implements OnInit {
 
   protected readonly privacyEmail = EMAIL.privacy;
   protected readonly donationUrl = DONATION_URL;
-  protected readonly updated = 'October 2026';
+  protected readonly updated = 'December 2026';
 
   /**
    * The disclosures below are gated on what the build actually does, so this

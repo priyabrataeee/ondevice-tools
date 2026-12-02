@@ -104,7 +104,7 @@ export const SITE_FOUNDED = '2026';
  * and covers visitors whose blockers stop Google's tag. Empty means no beacon is
  * loaded and no Cloudflare analytics host is allowed by the CSP.
  */
-export const CF_ANALYTICS_TOKEN = '9e856e8367e44f9e82e6ba782845890c';
+export const CF_ANALYTICS_TOKEN = '';
 
 /**
  * Google Analytics 4 measurement id.
