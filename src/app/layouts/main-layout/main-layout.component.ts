@@ -236,6 +236,14 @@ import { ToastContainerComponent } from '../../shared/components/toast/toast-con
               } @else {
                 <a routerLink="/privacy" fragment="privacy-choices" class="underline transition-colors hover:text-fg">Your privacy choices</a>
               }
+              ·
+              <a
+                href="https://office-utilities.org/"
+                target="_blank"
+                rel="noopener"
+                class="underline transition-colors hover:text-fg"
+                >Sister site: Office Utilities</a
+              >
             </p>
             <p class="flex items-center gap-1.5">
               <app-icon name="lock" class="h-3.5 w-3.5" />
