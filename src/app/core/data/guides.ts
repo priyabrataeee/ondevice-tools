@@ -215,7 +215,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'unix-timestamps-explained',
-    title: 'Unix timestamps explained: seconds, milliseconds and time zones',
+    title: 'Unix timestamps explained: seconds, milliseconds, time zones',
     description:
       'Read and convert Unix timestamps with confidence. Tell seconds from milliseconds, compare UTC with local time, check token expiry and avoid the 2038 overflow.',
     summary:

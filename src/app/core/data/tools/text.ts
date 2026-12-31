@@ -20,6 +20,7 @@ export const TEXT_TOOLS: Tool[] = [
       { q: 'Is my text uploaded anywhere?', a: 'No. The comparison runs entirely in your browser, which is what makes it safe to paste a contract, a config file or production logs into it.' },
     ],
     about: [
+      'Text Compare shows exactly what changed between two texts. It marks each line as added, removed, changed or unchanged, highlights the words that differ, and does all of it in your browser, so nothing you paste is uploaded.',
       'Spotting what changed between two versions of a document by reading them side by side is slow and unreliable — the eye skips over a single altered word or a line that moved. A diff does the comparison mechanically and shows only what actually differs.',
       'This tool aligns the two texts, marks each line as added, removed, changed or unchanged, and highlights the individual words that differ within a changed line. Case, whitespace and blank lines can each be ignored, and the result can be copied or downloaded as a standard unified diff.',
     ],
